@@ -1,0 +1,7 @@
+{
+  "board": "STM32L476G-DISCO",
+  "device": "STM32L476VGT3",
+  "core": "Cortex-M4",
+  "order": 0,
+  "toolchain": "GCC"
+}
